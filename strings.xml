@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">কুইজি বাংলা</string>
+    <string name="quizzy_url">https://YOUR-HOSTED-QUIZZY-DOMAIN/</string>
+</resources>
